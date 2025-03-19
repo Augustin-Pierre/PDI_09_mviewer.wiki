@@ -1,12 +1,14 @@
 # Installer le projet 
 
-Ce est basé sur l'utilisation de [mviewer](https://mviewer.github.io/fr/), une application cartographique développée par la Région Bretagne sous le nom de Kartenn. 
+Ce est basé sur l'utilisation de [mviewer](https://mviewer.github.io/fr/), une application cartographique développée par la Région Bretagne sous le nom de Kartenn.
+
+Le projet a été effectué avec une instance Apache (via l'installation de MAMP). Nous conseillons de télécharger [MAMP](https://www.mamp.info/en/windows/) et 
 
 ## Avec git
 
 ## Sans git
 
-
+Télécharger le [fichier zip](https://github.com/Augustin-Pierre/PDI_09_mviewer/archive/refs/heads/main.zip) du projet disponible sur le dépôt Github du projet.
 
 # Installer Geoserver 
 
