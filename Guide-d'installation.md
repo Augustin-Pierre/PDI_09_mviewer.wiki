@@ -2,9 +2,11 @@
 
 Ce est basé sur l'utilisation de [mviewer](https://mviewer.github.io/fr/), une application cartographique développée par la Région Bretagne sous le nom de Kartenn.
 
-Le projet a été effectué avec une instance de serveur Apache (via l'installation de MAMP). Nous conseillons de télécharger [MAMP](https://www.mamp.info/en/windows/).
+## Installations nécessaires et recommandées
 
-Nous recommandons de plus d'utiliser le logiciel [Visual Studio Code](https://code.visualstudio.com/)
+Le projet a été effectué avec une instance de serveur Apache (via l'installation de MAMP). Nous conseillons de télécharger [MAMP](https://www.mamp.info/en/windows/). --> faire qqchose sur l'utilisation de MAMP ?
+
+Nous recommandons de plus d'utiliser le logiciel [Visual Studio Code](https://code.visualstudio.com/) pour permettre da facilement ouvrir et modifier les fichiers.
 
 ## Avec git
 
@@ -27,7 +29,10 @@ Retenez bien l'endroit où vous avez installé Geoserver.
 
 ## Configuration du Geoserver
 
-Avant d'utiliser le Geoserver, il convient 
+Avant d'utiliser le Geoserver, il convient de le configurer pour notre utilisation.
+
+Dans le dossier d'installation Geoserver, allez dans le dossier 'webapps/geoserver/WEB-INF' et ouvrez le fichier 'web.xml'. Cherchez le bloc autorisant les requêtes CORS en Jetty (qui se situe généralement ligne 141): '<!-- Uncomment following filter to enable CORS in Jetty. Do not forget the second config block further down. -->'. Décommentez l'entièreté du bloc de programmation situé en dessous (jusqu'à la ligne 161, ne pas décommenter l'entête ligne 141). Sur VScode, vous pouvez sélectionner l'entièreté du bloc puis pressez 'Ctrl+:'.
+
 
 
 Normalement, avec l'installation de Geoserver, ont été créé deux applications sur votre machine, qui sont 'Start Geoserver' et 'Stop Geoserver'. 
