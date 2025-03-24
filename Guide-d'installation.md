@@ -31,17 +31,17 @@ Retenez bien l'endroit où vous avez installé Geoserver.
 
 Avant d'utiliser le Geoserver, il convient de le configurer pour notre utilisation.
 
-Dans le dossier d'installation Geoserver, allez dans le dossier 'webapps/geoserver/WEB-INF' et ouvrez le fichier 'web.xml'. Cherchez le bloc autorisant les requêtes CORS en Jetty (qui se situe généralement ligne 141): '<!-- Uncomment following filter to enable CORS in Jetty. Do not forget the second config block further down. -->'. Décommentez l'entièreté du bloc de programmation situé en dessous (jusqu'à la ligne 161, ne pas décommenter l'entête ligne 141). Sur VScode, vous pouvez sélectionner l'entièreté du bloc puis pressez 'Ctrl+:'.
+Dans le dossier d'installation Geoserver, allez dans le dossier 'webapps/geoserver/WEB-INF' et ouvrez le fichier 'web.xml'. Cherchez le bloc autorisant les requêtes CORS en Jetty (qui se situe généralement ligne 141): `<!-- Uncomment following filter to enable CORS in Jetty. Do not forget the second config block further down. -->`. Décommentez l'entièreté du bloc de programmation situé en dessous (jusqu'à la ligne 161, ne pas décommenter l'entête ligne 141). Sur VScode, vous pouvez sélectionner l'entièreté du bloc puis pressez 'Ctrl+:'.
 
-De même, décommentez le bloc situé en-dessous de l'entête '<!-- Uncomment following filter-mapping to enable CORS -->' (ligne 193).
+De même, décommentez le bloc situé en dessous de l'entête `<!-- Uncomment following filter-mapping to enable CORS -->` (ligne 193).
 
 
 
-Normalement, avec l'installation de Geoserver, ont été créé deux applications sur votre machine, qui sont 'Start Geoserver' et 'Stop Geoserver'. 
+Normalement, avec l'installation de Geoserver, ont été créé deux applications sur votre machine, qui sont `Start Geoserver` et `Stop Geoserver`. 
 ![image](https://github.com/user-attachments/assets/7904070f-12e2-497b-b0a0-22b0d2ae95c6)
 
-Pour lancer le serveur pour la première fois, n'utilisez pas 'Start Geoserver'. Commencez par lancer 'Stop Geoserver' pour être sûr que le programme ne tourne pas en arrière-plan (Geoserver se lance parfois dès l'installation). 
-Puis allez dans le dossier d'installation Geoserver, puis cherchez dans le dossier 'bin' le fichier 'startup.bat'. Lancez ce programme, et attendez jusqu'à que s'affiche le message 'Server:main: Started'. LAISSEZ CE PROGRAMME OUVERT tout le temps de l'utilisation du Geoserver, sinon cela le fermera.
+Pour lancer le serveur pour la première fois, n'utilisez pas 'Start Geoserver'. Commencez par lancer `Stop Geoserver` pour être sûr que le programme ne tourne pas en arrière-plan (Geoserver se lance parfois dès l'installation). 
+Puis allez dans le dossier d'installation Geoserver, puis cherchez dans le dossier 'bin' le fichier `startup.bat`. Lancez ce programme, et attendez jusqu'à que s'affiche le message `Server:main: Started`. LAISSEZ CE PROGRAMME OUVERT tout le temps de l'utilisation du Geoserver, sinon cela le fermera.
 
 
 
