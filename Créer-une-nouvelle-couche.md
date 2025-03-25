@@ -1,3 +1,3 @@
 # Créer une nouvelle couche simplement
 
-# Créer une `custome_layer`
+# Créer une `custom_layer`
